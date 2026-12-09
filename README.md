@@ -1,5 +1,8 @@
-![Project Banner](aj.png)
+<p align="center">
+  <img src="aj.png" alt="Warrior" width="100%">
+</p>
 
+# Project Name
 # Hi, I'm Ahamed Jaseem J
 
 Third-year Computer Science student at SSN College of Engineering, Chennai. I build backend APIs and AI applications, and I'm looking for internships in software engineering and AI.
