@@ -26,7 +26,7 @@ Built FastAPI backends, a RAG system and multi-agent workflows.
 
 ## Interests
 
-Software development,AI Agents and rag systems,Networking, ethical hacking and basic script writing for automation in Linux.
+Software development,AI Agents and rag systems,Computer Networks , Ethical hacking and basic script writing for automation in Linux.
 
 ## Contact
 
