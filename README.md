@@ -4,12 +4,12 @@ Third-year Computer Science student at SSN College of Engineering, Chennai. I bu
 
 ## Tech Stack
 
-- **Languages:** Java, Python, TypeScript
+- **Languages:** Java, Python, TypeScript,Bash
 - **Backend:** Spring Boot, FastAPI, Node.js, REST APIs, JWT
-- **Frontend:** React.js, Tailwind CSS
-- **Databases and Infra:** MySQL, MongoDB, Oracle SQL, Redis, Docker
+- **Frontend:** React.js 
+- **Databases and Infra:** MySQL, MongoDB, Oracle SQL, Redis
 - **AI / GenAI:** RAG, LLM Tool Calling, Multi-Agent Systems, MCP, ChromaDB
-- **Tools:** Git, Postman, VS Code, IntelliJ IDEA
+- **Tools:** Git, Postman, VS Code, IntelliJ IDEA,Docker
 
 ## Projects
 
@@ -26,7 +26,7 @@ Built FastAPI backends, a RAG system and multi-agent workflows.
 
 ## Interests
 
-Networking, ethical hacking and bash scripting on Linux.
+Software development,AI Agents and rag systems,Networking, ethical hacking and basic script writing for automation in Linux.
 
 ## Contact
 
