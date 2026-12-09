@@ -1,4 +1,4 @@
-![Warrior](./aj.png)
+![Warrior](./aj(1).png)
 
 # Hi, I'm Ahamed Jaseem J
 
